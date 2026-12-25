@@ -17,5 +17,6 @@ Welcome to my Power BI portfolio! Here you will find end-to-end business intelli
 ---
 
 ## 📫 Connect With Me
+* **GitHub:** [@karkiarun-np](https://github.com)
 * **LinkedIn:** www.linkedin.com/in/karkiarun
 * **Email:** karkiarun.space@gmail.com
