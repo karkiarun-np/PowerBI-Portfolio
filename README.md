@@ -10,5 +10,10 @@ Welcome to my Power BI portfolio! Here you will find end-to-end business intelli
 [![Preview](01-Madhav-Ecommerce-Sales/Dashboard.png)](./01-Madhav-Ecommerce-Sales)
 * 👉 **[View Case Study & `.pbix` File](./01-Madhav-Ecommerce-Sales)**
 
-* **GitHub:** [karkiarun-np](https://github.com)
-* **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+* **Summary:** Tracks 438K sales, 37K profit, and 6K units across Indian states and categories.
+* **Tools:** Power BI Desktop, Power Query, Data Modeling
+* 👉 **[View Case Study & `.pbix` File](./01-Madhav-Ecommerce-Sales)**
+
+## 📫 Contact
+* **GitHub:** [karkiarun-np](https://github.com/karkiarun-np)
+* **LinkedIn:** [karkiarun](https://linkedin.com)
