@@ -28,3 +28,4 @@ This project is an interactive Power BI dashboard built to track and analyze onl
 * `Madhav_Ecommerce_Sales.pbix` – Interactive Power BI report file
 * `Madhav_Ecommerce_Sales.pdf` – Static PDF export of the dashboard
 * `dashboard.png` – Screenshot of the final dashboard
+* `Data_model.png` – Screenshot of the data model
