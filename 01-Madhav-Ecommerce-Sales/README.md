@@ -1,6 +1,6 @@
 # 🛒 Madhav Ecommerce Sales Dashboard
 
-![Madhav Ecommerce Sales Dashboard](./dashboard.png)
+![Madhav Ecommerce Sales Dashboard](dashboard.png)
 
 ## 🎯 Project Overview
 This project is an interactive Power BI dashboard built to track and analyze online sales performance for **Madhav Ecommerce**. Using dynamic Quarter and State slicers, the report helps stakeholders monitor overall revenue, profit, order quantities, customer spending, and monthly profit trends across product categories and payment methods.
